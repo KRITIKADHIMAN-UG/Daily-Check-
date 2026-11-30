@@ -79,6 +79,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [1140-stone-game-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1140-stone-game-ii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1354-construct-target-array-with-multiple-sums](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1354-construct-target-array-with-multiple-sums) |
+| [1357-apply-discount-every-n-orders](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1357-apply-discount-every-n-orders) |
 | [1514-path-with-maximum-probability](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1514-path-with-maximum-probability) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1631-path-with-minimum-effort](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1631-path-with-minimum-effort) |
@@ -135,6 +136,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0525-contiguous-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0525-contiguous-array) |
 | [0817-linked-list-components](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0817-linked-list-components) |
+| [1357-apply-discount-every-n-orders](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1396-design-underground-system) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
@@ -422,6 +424,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0341-flatten-nested-list-iterator](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0341-flatten-nested-list-iterator) |
 | [0707-design-linked-list](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0707-design-linked-list) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1352-product-of-the-last-k-numbers) |
+| [1357-apply-discount-every-n-orders](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1396-design-underground-system) |
 | [1603-design-parking-system](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1603-design-parking-system) |
 ## Simulation
