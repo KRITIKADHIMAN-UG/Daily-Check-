@@ -184,6 +184,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2914-minimum-number-of-changes-to-make-binary-string-beautiful) |
 | [2942-find-words-containing-character](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2942-find-words-containing-character) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3884-first-matching-character-from-both-ends) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Stack
@@ -200,6 +201,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [1021-remove-outermost-parentheses](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1021-remove-outermost-parentheses) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [3420-count-non-decreasing-subarrays-after-k-operations](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3420-count-non-decreasing-subarrays-after-k-operations) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
@@ -442,6 +444,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [2243-calculate-digit-sum-of-a-string](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [3360-stone-removal-game](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3379-transformed-array) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Counting
 |  |
 | ------- |
