@@ -89,6 +89,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2150-find-all-lonely-numbers-in-the-array) |
+| [2256-minimum-average-difference](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2256-minimum-average-difference) |
 | [2305-fair-distribution-of-cookies](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2305-fair-distribution-of-cookies) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2333-minimum-sum-of-squared-difference) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2778-sum-of-squares-of-special-elements) |
@@ -646,6 +647,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [1352-product-of-the-last-k-numbers](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1352-product-of-the-last-k-numbers) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1872-stone-game-viii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1872-stone-game-viii) |
+| [2256-minimum-average-difference](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2256-minimum-average-difference) |
 | [3903-smallest-stable-index-i](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3904-smallest-stable-index-ii) |
 ## Game Theory
