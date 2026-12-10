@@ -90,6 +90,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [2097-valid-arrangement-of-pairs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2097-valid-arrangement-of-pairs) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2256-minimum-average-difference](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2256-minimum-average-difference) |
+| [2295-replace-elements-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2301-match-substring-after-replacement) |
 | [2305-fair-distribution-of-cookies](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2305-fair-distribution-of-cookies) |
 | [2333-minimum-sum-of-squared-difference](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2333-minimum-sum-of-squared-difference) |
@@ -142,6 +143,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [1357-apply-discount-every-n-orders](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1396-design-underground-system) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2150-find-all-lonely-numbers-in-the-array) |
+| [2295-replace-elements-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2301-match-substring-after-replacement) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 | [2916-subarrays-distinct-element-sum-of-squares-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2916-subarrays-distinct-element-sum-of-squares-ii) |
@@ -450,6 +452,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0657-robot-return-to-origin](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0657-robot-return-to-origin) |
 | [1603-design-parking-system](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1603-design-parking-system) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2295-replace-elements-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2295-replace-elements-in-an-array) |
 | [3360-stone-removal-game](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3379-transformed-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3561-resulting-string-after-adjacent-removals) |
