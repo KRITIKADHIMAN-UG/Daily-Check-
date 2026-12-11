@@ -194,6 +194,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [2942-find-words-containing-character](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2942-find-words-containing-character) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3983-subsequence-after-one-replacement) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Stack
 |  |
@@ -511,6 +512,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0455-assign-cookies](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0455-assign-cookies) |
 | [2911-minimum-changes-to-make-k-semi-palindromes](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2911-minimum-changes-to-make-k-semi-palindromes) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3983-subsequence-after-one-replacement](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3983-subsequence-after-one-replacement) |
 ## Greedy
 |  |
 | ------- |
