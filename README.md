@@ -72,6 +72,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0561-array-partition](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0561-array-partition) |
 | [0654-maximum-binary-tree](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0654-maximum-binary-tree) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0744-find-smallest-letter-greater-than-target) |
+| [0794-valid-tic-tac-toe-state](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0794-valid-tic-tac-toe-state) |
 | [0817-linked-list-components](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0817-linked-list-components) |
 | [0835-image-overlap](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0835-image-overlap) |
 | [0896-monotonic-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0896-monotonic-array) |
@@ -587,6 +588,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0036-valid-sudoku](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0036-valid-sudoku) |
 | [0074-search-a-2d-matrix](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0079-word-search) |
+| [0794-valid-tic-tac-toe-state](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0794-valid-tic-tac-toe-state) |
 | [0835-image-overlap](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0835-image-overlap) |
 | [1631-path-with-minimum-effort](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1631-path-with-minimum-effort) |
 | [1992-find-all-groups-of-farmland](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1992-find-all-groups-of-farmland) |
