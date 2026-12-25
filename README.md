@@ -337,6 +337,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0501-find-mode-in-binary-search-tree](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0538-convert-bst-to-greater-tree](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0538-convert-bst-to-greater-tree) |
 | [0563-binary-tree-tilt](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0563-binary-tree-tilt) |
+| [0672-bulb-switcher-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0743-network-delay-time) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -386,6 +387,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0301-remove-invalid-parentheses](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0301-remove-invalid-parentheses) |
 | [0322-coin-change](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0322-coin-change) |
 | [0399-evaluate-division](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0399-evaluate-division) |
+| [0672-bulb-switcher-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0672-bulb-switcher-ii) |
 | [0684-redundant-connection](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0684-redundant-connection) |
 | [0743-network-delay-time](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0743-network-delay-time) |
 | [1203-sort-items-by-groups-respecting-dependencies](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1203-sort-items-by-groups-respecting-dependencies) |
@@ -504,6 +506,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0319-bulb-switcher](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0319-bulb-switcher) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0672-bulb-switcher-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0672-bulb-switcher-ii) |
 | [1140-stone-game-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1140-stone-game-ii) |
 | [1201-ugly-number-iii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1201-ugly-number-iii) |
 | [1352-product-of-the-last-k-numbers](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1352-product-of-the-last-k-numbers) |
@@ -656,6 +659,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | ------- |
 | [0029-divide-two-integers](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0029-divide-two-integers) |
 | [0421-maximum-xor-of-two-numbers-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0421-maximum-xor-of-two-numbers-in-an-array) |
+| [0672-bulb-switcher-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0672-bulb-switcher-ii) |
 | [2305-fair-distribution-of-cookies](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2305-fair-distribution-of-cookies) |
 | [2897-apply-operations-on-array-to-maximize-sum-of-squares](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2897-apply-operations-on-array-to-maximize-sum-of-squares) |
 ## Bitmask
