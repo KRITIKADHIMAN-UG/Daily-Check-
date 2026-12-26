@@ -121,6 +121,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
+| [3842-toggle-light-bulbs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3842-toggle-light-bulbs) |
 | [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3876-construct-uniform-parity-array-ii) |
@@ -163,6 +164,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3740-minimum-distance-between-three-equal-elements-i](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3740-minimum-distance-between-three-equal-elements-i) |
+| [3842-toggle-light-bulbs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3842-toggle-light-bulbs) |
 | [3934-smallest-unique-subarray](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3934-smallest-unique-subarray) |
 ## String
 |  |
@@ -458,6 +460,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [3551-minimum-swaps-to-sort-by-digit-sum](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3551-minimum-swaps-to-sort-by-digit-sum) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3842-toggle-light-bulbs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3842-toggle-light-bulbs) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 ## Design
 |  |
@@ -481,6 +484,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [3360-stone-removal-game](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3360-stone-removal-game) |
 | [3379-transformed-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3379-transformed-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3561-resulting-string-after-adjacent-removals) |
+| [3842-toggle-light-bulbs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3842-toggle-light-bulbs) |
 ## Counting
 |  |
 | ------- |
