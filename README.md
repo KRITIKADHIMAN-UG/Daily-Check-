@@ -212,6 +212,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3884-first-matching-character-from-both-ends](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3894-traffic-signal-color) |
 | [3983-subsequence-after-one-replacement](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3983-subsequence-after-one-replacement) |
 | [4043-count-rotations-with-exactly-k-equal-adjacent-pairs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/4043-count-rotations-with-exactly-k-equal-adjacent-pairs) |
 ## Stack
@@ -485,6 +486,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [3379-transformed-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3379-transformed-array) |
 | [3561-resulting-string-after-adjacent-removals](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3842-toggle-light-bulbs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
 | ------- |
@@ -526,6 +528,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [3871-count-commas-in-range-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3876-construct-uniform-parity-array-ii) |
+| [3894-traffic-signal-color](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3894-traffic-signal-color) |
 ## Two Pointers
 |  |
 | ------- |
