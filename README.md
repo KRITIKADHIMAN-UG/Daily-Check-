@@ -130,6 +130,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [3934-smallest-unique-subarray](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3934-smallest-unique-subarray) |
 | [3946-maximum-number-of-items-from-sale-i](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3946-maximum-number-of-items-from-sale-i) |
 | [3947-maximum-number-of-items-from-sale-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3947-maximum-number-of-items-from-sale-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -706,6 +707,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
 | [3903-smallest-stable-index-i](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Game Theory
 |  |
 | ------- |
