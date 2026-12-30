@@ -88,6 +88,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [1882-process-tasks-using-servers](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1882-process-tasks-using-servers) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1992-find-all-groups-of-farmland](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1992-find-all-groups-of-farmland) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2091-removing-minimum-and-maximum-from-array) |
@@ -154,6 +155,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0817-linked-list-components](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0817-linked-list-components) |
 | [1357-apply-discount-every-n-orders](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1396-design-underground-system) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2262-total-appeal-of-a-string](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2295-replace-elements-in-an-array) |
@@ -202,6 +204,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -496,6 +499,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | ------- |
 | [0169-majority-element](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0169-majority-element) |
 | [1603-design-parking-system](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1603-design-parking-system) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [3046-split-the-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3046-split-the-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
