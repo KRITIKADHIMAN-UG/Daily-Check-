@@ -368,6 +368,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0098-validate-binary-search-tree](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0099-recover-binary-search-tree) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0278-first-bad-version](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0374-guess-number-higher-or-lower) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0501-find-mode-in-binary-search-tree) |
 | [0538-convert-bst-to-greater-tree](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0538-convert-bst-to-greater-tree) |
@@ -662,6 +663,7 @@ The language used depends on the problem, learning objectives, and experimentati
 ## Interactive
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0278-first-bad-version) |
 | [0374-guess-number-higher-or-lower](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0374-guess-number-higher-or-lower) |
 ## Bracket Sequences
 |  |
