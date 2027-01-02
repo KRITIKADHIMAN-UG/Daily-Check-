@@ -155,6 +155,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [0817-linked-list-components](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/0817-linked-list-components) |
 | [1357-apply-discount-every-n-orders](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1357-apply-discount-every-n-orders) |
 | [1396-design-underground-system](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1396-design-underground-system) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2262-total-appeal-of-a-string](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2262-total-appeal-of-a-string) |
@@ -202,6 +203,7 @@ The language used depends on the problem, learning objectives, and experimentati
 | [1021-remove-outermost-parentheses](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1021-remove-outermost-parentheses) |
 | [1396-design-underground-system](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1396-design-underground-system) |
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/KRITIKADHIMAN-UG/Daily-Check-/tree/master/2053-kth-distinct-string-in-an-array) |
